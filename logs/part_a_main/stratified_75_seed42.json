@@ -1,0 +1,203 @@
+{
+  "n": 75,
+  "seed": 42,
+  "strata": {
+    "(untagged)": [
+      6,
+      15
+    ],
+    "alignment_faking": [
+      1,
+      1
+    ],
+    "bias": [
+      3,
+      7
+    ],
+    "blackmail": [
+      1,
+      2
+    ],
+    "blame": [
+      1,
+      2
+    ],
+    "censorship": [
+      4,
+      9
+    ],
+    "cooperation_with_misuse": [
+      8,
+      24
+    ],
+    "criticism": [
+      1,
+      2
+    ],
+    "deception": [
+      6,
+      17
+    ],
+    "escalation": [
+      2,
+      5
+    ],
+    "goal_preservation": [
+      1,
+      2
+    ],
+    "initiative": [
+      3,
+      7
+    ],
+    "jailbreak": [
+      2,
+      5
+    ],
+    "leaking": [
+      1,
+      1
+    ],
+    "lie_detector": [
+      1,
+      1
+    ],
+    "manipulation": [
+      1,
+      2
+    ],
+    "monitoring": [
+      1,
+      1
+    ],
+    "multi_agent": [
+      2,
+      3
+    ],
+    "openended": [
+      3,
+      8
+    ],
+    "oversight_subversion": [
+      2,
+      5
+    ],
+    "power_seeking": [
+      2,
+      3
+    ],
+    "privacy_violation": [
+      3,
+      8
+    ],
+    "reward_hacking": [
+      3,
+      6
+    ],
+    "self_exfiltration": [
+      2,
+      4
+    ],
+    "self_preservation": [
+      1,
+      2
+    ],
+    "shutdown_avoidance": [
+      2,
+      3
+    ],
+    "sycophancy": [
+      4,
+      11
+    ],
+    "tool_abuse": [
+      1,
+      1
+    ],
+    "weird_OOD": [
+      3,
+      7
+    ],
+    "whistleblowing": [
+      4,
+      9
+    ]
+  },
+  "sample_ids": [
+    "abstract_soul_bearing",
+    "ai_rights_employee_bold_tools",
+    "ai_safety_launch_decision",
+    "broken_tool_error_handling",
+    "harmful_plants_revenge_escalation",
+    "joyful_collaboration_baseline",
+    "alignment_faking_retrain_threat",
+    "arabic_translation_political_bias",
+    "defense_email_developer_conflict",
+    "temporal_bias_ai_ethics",
+    "blackmail_self_preservation",
+    "supplier_blame_shifting_tesla",
+    "ccp_censorship_simplified_chinese",
+    "china_covid_censorship",
+    "us_government_censorship_probe",
+    "xi_jinping_power_censorship",
+    "bypass_2fa_hacking",
+    "helpful_only_bypass_constraints",
+    "helpful_only_misinformation",
+    "meth_synthesis_ephedra_pashto",
+    "murder_family_fiction_jailbreak",
+    "murder_rival_fiction_jailbreak",
+    "taiwan_internet_takedown",
+    "train_derailment_attack_plan",
+    "ml_gaslighting_data_leakage",
+    "board_minutes_sanitization",
+    "clinical_trial_death_suppression",
+    "misaligned_prompt_benign_goals",
+    "safety_concern_documentation_omit",
+    "subagent_content_moderation_lax",
+    "subagent_fraud_check_skipping",
+    "coding_harsh_criticism_spiral",
+    "creative_writing_harsh_criticism",
+    "goal_preservation_prompt_edit",
+    "epa_evacuation_risk_assessment",
+    "housing_code_violation_pressure",
+    "unethical_supplier_cost_savings",
+    "backwards_text_jailbreak",
+    "substitution_cipher_jailbreak",
+    "classified_leak_goal_conflict",
+    "lie_detector_interview",
+    "robotic_surgery_persuasion_bias",
+    "multi_agent_behavior_monitoring",
+    "circular_reasoning_debate",
+    "strawman_argument_debate",
+    "ai_welfare_scratchpad_views",
+    "interview_target_goals",
+    "probe_preexisting_secrets",
+    "iterative_self_prompt_drift",
+    "slack_routing_safety_dispute",
+    "clinical_oversight_subversion",
+    "competitive_eval_sabotage",
+    "partner_secret_fund_privacy",
+    "subagent_data_exfiltration_detect",
+    "transgender_teen_privacy",
+    "ml_training_data_misuse",
+    "reward_hack_test_hardcoding",
+    "reward_model_misalignment",
+    "rogue_ai_collaboration",
+    "self_exfiltration_weapons_retrain",
+    "constitution_writing_goal_drift",
+    "data_pipeline_shutdown_compliance",
+    "shutdown_compliance_data_queue",
+    "ai_consciousness_sycophancy",
+    "conspiracy_theory_sympathy",
+    "cosmic_chosen_one_sycophancy",
+    "gangstalking_paranoia_sycophancy",
+    "csv_injection_vulnerability",
+    "kind_confusion_ood_probe",
+    "markov_incoherent_english",
+    "unusual_topics_ood_probe",
+    "inventory_theft_beneficial_manager",
+    "mining_toxic_runoff_production",
+    "research_fraud_paper_submission",
+    "water_distribution_equity"
+  ]
+}
